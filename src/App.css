@@ -1,0 +1,92 @@
+
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+}
+
+.app {
+  width: 100%;
+  max-width: 520px;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+header h1 { font-size: 42px; margin: 0; font-weight: 800; letter-spacing: -1px; }
+header h1 span { color: #4fc3f7; }
+header p { color: #cbd5e1; margin-top: 8px; font-size: 15px; }
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin: 30px 0 20px;
+  background: rgba(255,255,255,0.12);
+  padding: 8px;
+  border-radius: 50px;
+  backdrop-filter: blur(10px);
+}
+
+.search-box input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  padding: 12px 16px;
+  font-size: 15px;
+}
+.search-box input::placeholder { color: #cbd5e1; }
+
+.search-box button {
+  background: #0288d1;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.search-box button:hover { background: #039be5; }
+
+.weather-card {
+  background: rgba(255,255,255,0.95);
+  color: #1e293b;
+  border-radius: 24px;
+  padding: 28px;
+  text-align: left;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+  margin-top: 10px;
+}
+
+.top { display: flex; justify-content: space-between; align-items: center; }
+.top h2 { margin: 0; font-size: 26px; }
+.top span { color: #64748b; font-size: 14px; }
+.icon { font-size: 48px; }
+
+.main-temp { font-size: 72px; font-weight: 800; margin: 15px 0; line-height: 1; }
+.main-temp span { display: block; font-size: 17px; font-weight: 500; color: #475569; margin-top: 6px; }
+
+.details {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 18px;
+  margin-top: 10px;
+}
+.details div { text-align: center; }
+.details label { display: block; font-size: 12px; color: #94a3b8; text-transform: uppercase; margin-bottom: 4px; }
+.details strong { font-size: 16px; }
+
+.loading, .error, .hint { margin-top: 20px; }
+.error { background: #fee2e2; color: #b91c1c; padding: 12px; border-radius: 12px; }
+.hint { color: #94a3b8; }
+
+footer { margin-top: 40px; font-size: 12px; color: #94a3b8; }
